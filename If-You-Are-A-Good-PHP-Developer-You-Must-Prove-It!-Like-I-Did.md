@@ -1,8 +1,7 @@
 The rivalry between programmers may not be as well-known, but it’s no less fierce a competition. Now for a while imagine yourself as an HR of a reputable development company who has resumes of two software developers: Dev A vs. Dev B. Right from languages to frameworks, platforms, methodologies, industries, you find everything identical as if you are interviewing the same person twice- on paper. But only technical skills and experience is not enough to get you so far. One of the most winning traits of a successful programmer is he must be capable enough to cultivate critical behavioral characteristics and mindsets with ease. 
 
-<div style="text-align:center" markdown="1">
-![PHP developer <>](https://www.elegantthemes.com/blog/wp-content/uploads/2015/10/webdesigner.jpg)
-</div>
+![PHP developer <>](https://www.elegantthemes.com/blog/wp-content/uploads/2015/10/webdesigner.jpg#center)
+
 
 **Important Lessons Learned…**
 
